@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500&display=swap");
+
 * {
   box-sizing: border-box;
 }
@@ -7,6 +9,8 @@
   --ink: rgba(0, 0, 0, .82);
   --muted: rgba(0, 0, 0, .48);
   --line: rgba(0, 0, 0, .13);
+  --serif-latin: Georgia, "Times New Roman", serif;
+  --serif-cjk: "Noto Serif SC", "Songti SC", "STSong", "SimSun", "Source Han Serif SC", serif;
 }
 
 html {
@@ -51,7 +55,7 @@ a {
 
 .work-list a {
   display: inline;
-  font-family: Georgia, "Times New Roman", "Songti SC", serif;
+  font-family: var(--serif-latin);
   font-style: italic;
   font-size: clamp(2.55rem, 5.6vw, 5.75rem);
   line-height: 1.18;
@@ -59,6 +63,7 @@ a {
 }
 
 .work-list .cjk {
+  font-family: var(--serif-cjk);
   font-size: clamp(2.1rem, 4.65vw, 4.8rem);
   word-break: keep-all;
   overflow-wrap: normal;
@@ -230,11 +235,15 @@ a {
 .project-title h1 {
   margin: 0;
   max-width: 1040px;
-  font-family: Georgia, "Times New Roman", "Songti SC", serif;
+  font-family: var(--serif-latin);
   font-style: italic;
   font-weight: 400;
   font-size: clamp(3rem, 7vw, 7.4rem);
   line-height: .9;
+}
+
+.project-title h1.cjk-title {
+  font-family: var(--serif-cjk);
 }
 
 .project-title p {
